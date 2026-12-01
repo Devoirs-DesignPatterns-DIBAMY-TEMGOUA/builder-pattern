@@ -1,6 +1,7 @@
 package Model;
 
 public abstract class MonteurPizza {
+    protected Pizza pizza = new Pizza();
 
 public Pizza getPizza(){
     monterPate();
